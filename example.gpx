@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Carvewind PC">
+<trk><name>Illustrative path only</name><trkseg>
+<trkpt lat="40.974" lon="115.409"><ele>1990</ele><time>2026-12-12T01:10:00Z</time></trkpt>
+<trkpt lat="40.973" lon="115.408"><ele>1950</ele><time>2026-12-12T01:10:15Z</time></trkpt>
+<trkpt lat="40.973" lon="115.406"><ele>1910</ele><time>2026-12-12T01:10:30Z</time></trkpt>
+<trkpt lat="40.971" lon="115.405"><ele>1880</ele><time>2026-12-12T01:10:55Z</time></trkpt>
+<trkpt lat="40.970" lon="115.402"><ele>1800</ele><time>2026-12-12T01:11:23Z</time></trkpt>
+<trkpt lat="40.969" lon="115.401"><ele>1780</ele><time>2026-12-12T01:11:40Z</time></trkpt>
+<trkpt lat="40.968" lon="115.398"><ele>1730</ele><time>2026-12-12T01:12:08Z</time></trkpt>
+</trkseg></trk></gpx>

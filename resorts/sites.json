@@ -1,0 +1,366 @@
+{
+  "attribution": "Adapted from SnowGuide via OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who’s On First, © Mapterhorn. Stations from USDA NRCS SNOTEL.",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source": "https://snowguide.com/data/resorts.csv",
+  "date": "2026-11-02",
+  "sites": {
+    "jikepulin": {
+      "lat": 48.60581,
+      "lon": 87.54938,
+      "slug": "ski-area-way-1127891843"
+    },
+    "songhua": {
+      "lat": 43.67544,
+      "lon": 126.61472,
+      "slug": "songhua-lake-ski-resort"
+    },
+    "genting": {
+      "lat": 40.94884,
+      "lon": 115.4188,
+      "slug": "yunding-resort-secret-garden"
+    },
+    "thaiwoo": {
+      "lat": 40.87941,
+      "lon": 115.43515,
+      "slug": "ski-area-way-507703932"
+    },
+    "jiangjun": {
+      "lat": 47.82597,
+      "lon": 88.15615,
+      "slug": "ski-area-way-913214961"
+    },
+    "fulong": {
+      "lat": 40.96996,
+      "lon": 115.30454,
+      "slug": "ski-area-way-920010114"
+    },
+    "wanfeng": {
+      "lat": 41.64807,
+      "lon": 125.95398,
+      "slug": "wanfeng-tonghua-ski-resort"
+    },
+    "ruyi": {
+      "lat": 40.92441,
+      "lon": 115.48261,
+      "slug": "ski-area-way-1313133992"
+    },
+    "aoshan": {
+      "lat": 34.01881,
+      "lon": 107.39924,
+      "slug": "ski-area-way-1037156692"
+    },
+    "yabuli": {
+      "lat": 44.77447,
+      "lon": 128.43503,
+      "slug": "ski-area-way-1350577159"
+    },
+    "keketuohai": {
+      "lat": 47.17616,
+      "lon": 90.04957,
+      "slug": "koktokay-ski-resort"
+    },
+    "beidahu": {
+      "lat": 43.4122,
+      "lon": 126.61589,
+      "slug": "beidahu-ski-resort"
+    },
+    "silk": {
+      "lat": 43.43301,
+      "lon": 87.41359,
+      "slug": "ski-area-way-1350547403"
+    },
+    "wanda": {
+      "lat": 42.10243,
+      "lon": 127.50558,
+      "slug": "changbaishan-international-resort"
+    },
+    "wanlong": {
+      "lat": 40.96195,
+      "lon": 115.38972,
+      "slug": "wanlong-paradise-resort"
+    },
+    "galaxy": {
+      "lat": 40.99753,
+      "lon": 115.30355,
+      "slug": "ski-area-way-920010115"
+    },
+    "langshan": {
+      "lat": 46.5327,
+      "lon": 90.35261,
+      "slug": "ski-area-way-1101207107"
+    },
+    "whistler": {
+      "lat": 50.08479,
+      "lon": -122.92569,
+      "slug": "whistler-blackcomb"
+    },
+    "parkcity": {
+      "lat": 40.65339,
+      "lon": -111.55393,
+      "slug": "park-city-mountain-resort",
+      "station": {
+        "km": 3.7,
+        "id": "814:UT:SNTL",
+        "name": "Thaynes Canyon",
+        "offset": -8.0,
+        "elev": 2822
+      }
+    },
+    "palisades": {
+      "lat": 39.19191,
+      "lon": -120.25513,
+      "slug": "palisades-tahoe-olympic-valley",
+      "station": {
+        "km": 0.9,
+        "id": "784:CA:SNTL",
+        "name": "Palisades Tahoe",
+        "offset": -8.0,
+        "elev": 2441
+      }
+    },
+    "bigsky": {
+      "lat": 45.28175,
+      "lon": -111.41594,
+      "slug": "big-sky-resort",
+      "station": {
+        "km": 1.2,
+        "id": "590:MT:SNTL",
+        "name": "Lone Mountain",
+        "offset": -8.0,
+        "elev": 2688
+      }
+    },
+    "vail": {
+      "lat": 39.60174,
+      "lon": -106.349,
+      "slug": "vail",
+      "station": {
+        "km": 3.2,
+        "id": "842:CO:SNTL",
+        "name": "Vail Mountain",
+        "offset": -8.0,
+        "elev": 3136
+      }
+    },
+    "powder": {
+      "lat": 41.37928,
+      "lon": -111.76181,
+      "slug": "powder-mountain-ski-resort",
+      "station": {
+        "km": 0.7,
+        "id": "1300:UT:SNTL",
+        "name": "Powder Mountain",
+        "offset": -8.0,
+        "elev": 2588
+      }
+    },
+    "sunpeaks": {
+      "lat": 50.87771,
+      "lon": -119.88394,
+      "slug": "sun-peaks-resort"
+    },
+    "louise": {
+      "lat": 51.45377,
+      "lon": -116.1356,
+      "slug": "lake-louise-ski-area"
+    },
+    "trois": {
+      "lat": 45.3475,
+      "lon": 6.58104,
+      "slug": "les-trois-vallees"
+    },
+    "kitz": {
+      "lat": 47.39267,
+      "lon": 12.37945,
+      "slug": "kitzski"
+    },
+    "sfl": {
+      "lat": 47.05017,
+      "lon": 10.56727,
+      "slug": "serfaus-fiss-ladis"
+    },
+    "soelden": {
+      "lat": 46.95371,
+      "lon": 10.97711,
+      "slug": "solden"
+    },
+    "hoch": {
+      "lat": 47.26221,
+      "lon": 11.81747,
+      "slug": "hochzillertal-hochfugen"
+    },
+    "silvretta": {
+      "lat": 46.97447,
+      "lon": 10.32513,
+      "slug": "silvretta-arena-ischgl-samnaun"
+    },
+    "tignes": {
+      "lat": 45.4436,
+      "lon": 6.94487,
+      "slug": "tignes-val-disere"
+    },
+    "paradiski": {
+      "lat": 45.53469,
+      "lon": 6.76011,
+      "slug": "paradiski"
+    },
+    "portes": {
+      "lat": 46.21057,
+      "lon": 6.77248,
+      "slug": "les-portes-du-soleil"
+    },
+    "vallees": {
+      "lat": 46.12332,
+      "lon": 7.29316,
+      "slug": "4-vallees-verbier-la-tzoumaz-nendaz-veysonnaz-thyon"
+    },
+    "via": {
+      "lat": 44.96109,
+      "lon": 6.89477,
+      "slug": "sestriere"
+    },
+    "matterhorn": {
+      "lat": 45.9703,
+      "lon": 7.72117,
+      "slug": "zermatt-breuil-cervinia"
+    },
+    "arlberg": {
+      "lat": 47.18174,
+      "lon": 10.1675,
+      "slug": "ski-arlberg"
+    },
+    "grand": {
+      "lat": 42.54944,
+      "lon": 1.66946,
+      "slug": "grandvalira"
+    },
+    "crystal": {
+      "lat": 46.93368,
+      "lon": -121.49114,
+      "slug": "crystal-mountain-washington",
+      "station": {
+        "km": 3.2,
+        "id": "642:WA:SNTL",
+        "name": "Morse Lake",
+        "offset": -8.0,
+        "elev": 1646
+      }
+    },
+    "fortynine": {
+      "lat": 48.29194,
+      "lon": -117.56613,
+      "slug": "49-north-mountain-resort"
+    },
+    "mission": {
+      "lat": 47.28242,
+      "lon": -120.40926,
+      "slug": "mission-ridge-us",
+      "station": {
+        "km": 3.0,
+        "id": "841:WA:SNTL",
+        "name": "Upper Wheeler",
+        "offset": -8.0,
+        "elev": 1320
+      }
+    },
+    "summit": {
+      "lat": 47.42084,
+      "lon": -121.42132,
+      "slug": "summit-west",
+      "station": {
+        "km": 5.4,
+        "id": "672:WA:SNTL",
+        "name": "Olallie Meadows",
+        "offset": -8.0,
+        "elev": 1222
+      }
+    },
+    "spokane": {
+      "lat": 47.92653,
+      "lon": -117.10916,
+      "slug": "mt-spokane",
+      "station": {
+        "km": 5.4,
+        "id": "707:WA:SNTL",
+        "name": "Quartz Peak",
+        "offset": -8.0,
+        "elev": 1436
+      }
+    },
+    "white": {
+      "lat": 46.62208,
+      "lon": -121.39679,
+      "slug": "white-pass-ski-area",
+      "station": {
+        "km": 0.8,
+        "id": "692:WA:SNTL",
+        "name": "Pigtail Peak",
+        "offset": -8.0,
+        "elev": 1768
+      }
+    },
+    "stevens": {
+      "lat": 47.7355,
+      "lon": -121.08754,
+      "slug": "stevens-pass",
+      "station": {
+        "km": 1.2,
+        "id": "791:WA:SNTL",
+        "name": "Stevens Pass",
+        "offset": -8.0,
+        "elev": 1201
+      }
+    },
+    "baker": {
+      "lat": 48.85451,
+      "lon": -121.66594,
+      "slug": "mt-baker",
+      "station": {
+        "km": 9.1,
+        "id": "909:WA:SNTL",
+        "name": "Wells Creek",
+        "offset": -8.0,
+        "elev": 1231
+      }
+    },
+    "bluewood": {
+      "lat": 46.07638,
+      "lon": -117.85119,
+      "slug": "bluewood",
+      "station": {
+        "km": 4.7,
+        "id": "824:WA:SNTL",
+        "name": "Touchet",
+        "offset": -8.0,
+        "elev": 1682
+      }
+    },
+    "loup": {
+      "lat": 48.392,
+      "lon": -119.91864,
+      "slug": "loup-loup-ski-bowl"
+    },
+    "red": {
+      "lat": 49.1058,
+      "lon": -117.84698,
+      "slug": "red-mountain-resort"
+    },
+    "schweitzer": {
+      "lat": 48.37882,
+      "lon": -116.61502,
+      "slug": "schweitzer-mountain-resort",
+      "station": {
+        "km": 1.9,
+        "id": "738:ID:SNTL",
+        "name": "Schweitzer Basin",
+        "offset": -8.0,
+        "elev": 1856
+      }
+    },
+    "manning": {
+      "lat": 49.06917,
+      "lon": -120.82942,
+      "slug": "manning-park-resort"
+    }
+  }
+}

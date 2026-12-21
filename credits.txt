@@ -1,6 +1,46 @@
 刻风 CARVEWIND · 素材与许可
 
-封面为生成的滑雪场景，内置照片来自 Unsplash。图片、人物、雪道及雪况用于示例。
+部分演示配图为生成场景及 Unsplash，人物与内置轨迹用于示例。
+天气与降雪估算 https://open-meteo.com/ · CC BY 4.0 · 按时段汇总并换算单位。测站 USDA NRCS SNOTEL。坐标与许可见 resorts/sites.json 。
+卫星底图为 EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH https://eox.at (Contains modified Copernicus Sentinel data 2024) · 拼接裁切 · https://creativecommons.org/licenses/by-nc-sa/4.0/
+实景照片来自 Wikimedia Commons，署名与许可如下
+vail · Vail front side.jpg · Dbenbenn (推定) · https://commons.wikimedia.org/wiki/File:Vail_front_side.jpg · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/
+kitz · Kitzbuehel Panorama.jpg · www.gpix.at · https://commons.wikimedia.org/wiki/File:Kitzbuehel_Panorama.jpg · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+parkcity · Eagle Race Arena at Park City Resort.jpg · Rudi Riet · https://commons.wikimedia.org/wiki/File:Eagle_Race_Arena_at_Park_City_Resort.jpg · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+sunpeaks · Tod Mountain lifts in Sun Peaks resort.jpg · Anton Bielousov · https://commons.wikimedia.org/wiki/File:Tod_Mountain_lifts_in_Sun_Peaks_resort.jpg · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+sfl · Pezid 1.JPG · Root5.5 · https://commons.wikimedia.org/wiki/File:Pezid_1.JPG · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+whistler · Blackcomb panorama from whistler mountain.jpg · Prbass · https://commons.wikimedia.org/wiki/File:Blackcomb_panorama_from_whistler_mountain.jpg · CC BY-SA 2.5 · https://creativecommons.org/licenses/by-sa/2.5
+louise · Lake Louise 2018-03 ski.jpg · Pierre5018 · https://commons.wikimedia.org/wiki/File:Lake_Louise_2018-03_ski.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+trois · Jonction des pistes de ski à Val Thorens (hiver 2019).JPG · Florian Pépellin · https://commons.wikimedia.org/wiki/File:Jonction_des_pistes_de_ski_%C3%A0_Val_Thorens_(hiver_2019).JPG · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+palisades · Shirley Lake Express, Squaw Valley, California.jpg · Leijurv · https://commons.wikimedia.org/wiki/File:Shirley_Lake_Express,_Squaw_Valley,_California.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+bigsky · Lone Peak seen from Big Sky Resort, 2018.jpg · Rickmouser45 · https://commons.wikimedia.org/wiki/File:Lone_Peak_seen_from_Big_Sky_Resort,_2018.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+portes · Les Crosets Porte Du Soleil (120407495).jpeg · Martin Weinhardt · https://commons.wikimedia.org/wiki/File:Les_Crosets_Porte_Du_Soleil_(120407495).jpeg · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+hoch · Hochfuegen2.jpg · Eiswind · https://commons.wikimedia.org/wiki/File:Hochfuegen2.jpg · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+silvretta · Ischgl pists.jpg · Gürkan Sengün · https://commons.wikimedia.org/wiki/File:Ischgl_pists.jpg · Public domain · https://commons.wikimedia.org/wiki/File:Ischgl_pists.jpg
+soelden · Solden snow.JPG · bunny · https://commons.wikimedia.org/wiki/File:Solden_snow.JPG · Public domain · https://commons.wikimedia.org/wiki/File:Solden_snow.JPG
+matterhorn · 1 matterhorn panorama 2012.jpg · chensiyuan · https://commons.wikimedia.org/wiki/File:1_matterhorn_panorama_2012.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+arlberg · Sonnenkopf Ski Arlberg (203037193).jpeg · Martin Weinhardt · https://commons.wikimedia.org/wiki/File:Sonnenkopf_Ski_Arlberg_(203037193).jpeg · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+tignes · Tignes-winter.JPG · Tonkie · https://commons.wikimedia.org/wiki/File:Tignes-winter.JPG · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+via · Sestriere at Vialattea.jpg · Smt42 · https://commons.wikimedia.org/wiki/File:Sestriere_at_Vialattea.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+paradiski · Valley of Arc 1950 and 2000.jpg · DimiTalen · https://commons.wikimedia.org/wiki/File:Valley_of_Arc_1950_and_2000.jpg · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en
+vallees · Verbier (VS).jpg · Jérémy Toma · https://commons.wikimedia.org/wiki/File:Verbier_(VS).jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+grand · Estació d'esquí Pas de la Casa, Andorra, 2006.JPG · Carlesmari · https://commons.wikimedia.org/wiki/File:Estaci%C3%B3_d%27esqu%C3%AD_Pas_de_la_Casa,_Andorra,_2006.JPG · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+white · White Pass Ski Area.JPG · Goleh · https://commons.wikimedia.org/wiki/File:White_Pass_Ski_Area.JPG · Public domain · https://commons.wikimedia.org/wiki/File:White_Pass_Ski_Area.JPG
+yabuli · Yabuli Ski Resort.jpg · Cameraton Cleric · https://commons.wikimedia.org/wiki/File:Yabuli_Ski_Resort.jpg · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+crystal · Crystal Mountain Near Summit House.JPG · User:Kaleodu · https://commons.wikimedia.org/wiki/File:Crystal_Mountain_Near_Summit_House.JPG · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en
+fortynine · International Selkirk Loop - Skiing at 49 Degrees North - NARA - 7719616.jpg · NARA · 作者未署名 · https://commons.wikimedia.org/wiki/File:International_Selkirk_Loop_-_Skiing_at_49_Degrees_North_-_NARA_-_7719616.jpg · Public domain · https://commons.wikimedia.org/wiki/File:International_Selkirk_Loop_-_Skiing_at_49_Degrees_North_-_NARA_-_7719616.jpg
+spokane · Mount Spokane lodge 2 base area.jpg · YeSpud · https://commons.wikimedia.org/wiki/File:Mount_Spokane_lodge_2_base_area.jpg · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+baker · Mt Baker Ski Area Chair 5 and Gabl's run.jpg · SherpardH1239a · https://commons.wikimedia.org/wiki/File:Mt_Baker_Ski_Area_Chair_5_and_Gabl%27s_run.jpg · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en
+stevens · View of Stevens Pass resort from the top of Kehr's Chair (30 January 2025).jpg · Buidhe · https://commons.wikimedia.org/wiki/File:View_of_Stevens_Pass_resort_from_the_top_of_Kehr%27s_Chair_(30_January_2025).jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+loup · Loup Loup Ski Bowl (5 February 2025) (cropped).jpg · Buidhe · https://commons.wikimedia.org/wiki/File:Loup_Loup_Ski_Bowl_(5_February_2025)_(cropped).jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+summit · Views from the Internationale chairlift at Alpental (18 February 2025) 2.jpg · Buidhe · https://commons.wikimedia.org/wiki/File:Views_from_the_Internationale_chairlift_at_Alpental_(18_February_2025)_2.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+genting · Snowboard cross finish area edit.jpg · Kate McLoughlin · https://commons.wikimedia.org/wiki/File:Snowboard_cross_finish_area_edit.jpg · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+powder · Powder Mountain Hidden Lake Area.JPG · Baileypalblue · https://commons.wikimedia.org/wiki/File:Powder_Mountain_Hidden_Lake_Area.JPG · Public domain · https://commons.wikimedia.org/wiki/File:Powder_Mountain_Hidden_Lake_Area.JPG
+wanlong · 万龙雪场 - panoramio.jpg · 黑夜有灯 · https://commons.wikimedia.org/wiki/File:%E4%B8%87%E9%BE%99%E9%9B%AA%E5%9C%BA_-_panoramio.jpg · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+mission · Mission Ridge in 2010 from Chair 1.jpg · Thayne Tuason · https://commons.wikimedia.org/wiki/File:Mission_Ridge_in_2010_from_Chair_1.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+wanda · Fusong, Baishan, Jilin, China - panoramio (4).jpg · Chen Zhi · https://commons.wikimedia.org/wiki/File:Fusong,_Baishan,_Jilin,_China_-_panoramio_(4).jpg · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+red · View of granite mountain.jpg · John Johnston · https://commons.wikimedia.org/wiki/File:View_of_granite_mountain.jpg · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+silk · 中国新疆乌鲁木齐县 China Xinjiang Urumqi County, China Xinjiang - panoramio (12).jpg · 罗布泊 · https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%8E%BF_China_Xinjiang_Urumqi_County,_China_Xinjiang_-_panoramio_(12).jpg · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
 地形处理参考 [Mapzen Terrain Tiles](https://www.mapzen.com/blog/terrain-tile-service/) 和 [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)。地形瓦片源为 elevation-tiles-prod 的 Terrarium 高程，级别 12，x 为 3360 和 3361，y 为 1535 和 1536。由 scripts/terrain.mjs 生成本地明暗、雪面纹理和高度网格。地形数据来源包括 Mapzen、USGS、NASA SRTM 和相关贡献者，具体以 [数据来源及署名说明](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) 为准。雪道示意线没有真实地理校准。
 
 示例照片使用 Unsplash 公开素材，见 [Unsplash License](https://unsplash.com/license)。下表记录本地文件对应的来源，未核到署名时保留原图链接。

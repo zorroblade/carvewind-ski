@@ -1,0 +1,430 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06162a"><title>刻风 CARVEWIND · 片头回放</title></head>
+<body><style>
+  /* Critical artwork is self-contained. No app stylesheet or font is needed to paint it. */
+  html:not(.cw-styled),
+  body {
+    margin: 0;
+    background: #06162a;
+  }
+  #cw-intro,
+  .cw-recovery {
+    position: fixed;
+    inset: 0;
+    background: #06162a;
+    color: #fff;
+    overflow: hidden;
+  }
+  #cw-intro {
+    z-index: 2147483646;
+    touch-action: none;
+    user-select: none;
+    isolation: isolate;
+    animation: cw-exit 2500ms linear forwards;
+  }
+  #cw-intro .summit-light,
+  #cw-intro .ridge,
+  #cw-intro .drift,
+  #cw-intro .exposure {
+    position: absolute;
+    inset: 0;
+  }
+  #cw-intro .ridge {
+    background: radial-gradient(ellipse at 44% 35%, #abcdef, #112f50 68%);
+    filter: saturate(1.3) contrast(1.1);
+    transform-origin: 45% 39%;
+    animation: cw-push 2500ms cubic-bezier(0.16, 0.54, 0.32, 1) both;
+  }
+  #cw-intro .ridge img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 45% 40%;
+    inset: 0;
+  }
+  #cw-intro .ridge img:last-child {
+    opacity: 0;
+    transition: opacity 0.24s;
+  }
+  #cw-intro .ridge img.ready {
+    opacity: 1;
+  }
+  #cw-intro .summit-light {
+    background:
+      radial-gradient(ellipse 68% 50% at 4% 27%, #fff8def0, transparent 66%),
+      linear-gradient(180deg, #07336585, transparent 32%, #0329550a 41%, #041e3ab0 62%, #001020f7);
+  }
+  #cw-intro .exposure {
+    background: #05172b;
+    animation: cw-open 560ms ease-out forwards;
+  }
+  #cw-intro .drift {
+    inset: -18%;
+    background:
+      radial-gradient(ellipse 50% 10% at 28% 42%, #e1f8ff60, transparent),
+      radial-gradient(ellipse 36% 14% at 84% 50%, #bfefff52, transparent);
+    animation: cw-cloud 2500ms ease-out both;
+  }
+  #cw-intro .powder {
+    position: absolute;
+    inset: -12%;
+    width: 124%;
+    height: 124%;
+    fill: white;
+    opacity: 0.38;
+    animation: cw-snow 2500ms linear both;
+  }
+  #cw-intro .powder.near {
+    opacity: 0.6;
+    filter: blur(0.85px);
+    animation-name: cw-wind;
+  }
+  #cw-intro .cw-stage {
+    --cw-width: min(59vw, 57vh, 418px);
+    position: absolute;
+    inset: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px)
+      env(safe-area-inset-left, 0px);
+  }
+  #cw-intro .insignia {
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: var(--cw-width);
+    overflow: visible;
+    color: #b5ff40;
+    animation: cw-lift 2500ms linear both;
+  }
+  /* 39 / 206 aligns the end of the track with the upper tip of the first blade. */
+  #cw-intro .line-box {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: var(--cw-width);
+    top: 39%;
+    bottom: calc(38% + var(--cw-width) * 0.18932);
+  }
+  #cw-intro .line-box svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    color: #b5ff40;
+    overflow: visible;
+  }
+  #cw-intro .cut {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: cw-cut 640ms 700ms cubic-bezier(0.24, 0.54, 0.13, 1) forwards;
+  }
+  #cw-intro .under {
+    animation-delay: 910ms;
+    animation-duration: 430ms;
+  }
+  #cw-intro .track {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    opacity: 0;
+    animation: cw-carve 1220ms 85ms cubic-bezier(0.32, 0.09, 0.33, 1) both;
+  }
+  #cw-intro .echo {
+    animation-delay: 145ms;
+    stroke-width: 0.65;
+  }
+  #cw-intro .han {
+    animation: cw-word 580ms 890ms cubic-bezier(0.16, 0.78, 0.18, 1) both;
+  }
+  #cw-intro .latin {
+    animation: cw-name 460ms 986ms cubic-bezier(0.2, 0.68, 0.18, 1) both;
+  }
+  @keyframes cw-push {
+    from {
+      transform: scale(1.005);
+    }
+    to {
+      transform: scale(1.17);
+    }
+  }
+  @keyframes cw-open {
+    to {
+      opacity: 0;
+    }
+  }
+  @keyframes cw-cloud {
+    from {
+      transform: translateX(-12%) skewY(-8deg);
+      opacity: 0.18;
+    }
+    to {
+      transform: translateX(13%) skewY(-5deg);
+      opacity: 0.88;
+    }
+  }
+  @keyframes cw-snow {
+    from {
+      transform: translate(-4%, -3%);
+    }
+    to {
+      transform: translate(5%, 4%);
+    }
+  }
+  @keyframes cw-wind {
+    from {
+      transform: translate(-10%, -6%);
+    }
+    to {
+      transform: translate(12%, 10%);
+    }
+  }
+  @keyframes cw-carve {
+    0% {
+      stroke-dashoffset: 1;
+      opacity: 0;
+    }
+    17% {
+      opacity: 1;
+    }
+    52%,
+    58% {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+    90% {
+      opacity: 0.84;
+    }
+    100% {
+      stroke-dashoffset: -1;
+      opacity: 0;
+    }
+  }
+  @keyframes cw-cut {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes cw-word {
+    from {
+      opacity: 0;
+      transform: translateX(-14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes cw-name {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes cw-lift {
+    0%,
+    78% {
+      opacity: 1;
+    }
+    85%,
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes cw-exit {
+    0%,
+    86% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #cw-intro {
+      animation-duration: 650ms;
+    }
+    #cw-intro * {
+      animation: none !important;
+      transition: none !important;
+    }
+    #cw-intro .cut {
+      stroke-dashoffset: 0;
+    }
+    #cw-intro .exposure {
+      display: none;
+    }
+  }
+  .cw-recovery {
+    display: grid;
+    place-content: center;
+    text-align: center;
+    gap: 14px;
+    padding: 22px;
+    font:
+      16px/1.6 system-ui,
+      sans-serif;
+  }
+  .cw-recovery a,
+  .cw-recovery button {
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    font:
+      700 16px system-ui,
+      sans-serif;
+    text-decoration: none;
+    border-radius: 30px;
+    background: #b5ff40;
+    color: #101827;
+    padding: 13px 26px;
+  }
+  .cw-recovery a.secondary {
+    background: #243952;
+    color: white;
+  }
+  html:not(.cw-styled) #root {
+    display: none;
+  }
+  .cw-styled #root:not(:empty) + .cw-recovery {
+    display: none;
+  }
+</style>
+<div id="cw-intro" aria-hidden="true">
+  <div class="ridge">
+    <img alt="" src="data:image/webp;base64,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" />
+    <img alt="" src="../../ridge-8.webp" fetchpriority="high" onload="this.classList.add('ready')" />
+  </div>
+  <div class="drift"></div>
+  <div class="summit-light"></div>
+  <svg class="powder" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="7" cy="623" r="1.0"/><circle cx="725" cy="57" r="0.6"/><circle cx="565" cy="925" r="0.8"/><circle cx="77" cy="525" r="1.6"/><circle cx="842" cy="75" r="1.7"/><circle cx="478" cy="437" r="1.1"/><circle cx="453" cy="214" r="0.5"/><circle cx="576" cy="329" r="1.1"/><circle cx="626" cy="147" r="0.9"/><circle cx="946" cy="855" r="1.4"/><circle cx="580" cy="9" r="1.4"/><circle cx="918" cy="45" r="0.5"/><circle cx="49" cy="141" r="1.0"/><circle cx="250" cy="760" r="0.9"/><circle cx="757" cy="572" r="1.7"/><circle cx="129" cy="205" r="0.5"/><circle cx="349" cy="22" r="1.3"/><circle cx="772" cy="968" r="0.7"/><circle cx="142" cy="33" r="0.6"/><circle cx="929" cy="644" r="1.7"/><circle cx="813" cy="304" r="0.7"/><circle cx="307" cy="766" r="1.0"/><circle cx="828" cy="306" r="0.5"/><circle cx="23" cy="95" r="0.5"/><circle cx="26" cy="520" r="1.1"/><circle cx="599" cy="364" r="0.6"/><circle cx="433" cy="742" r="0.7"/><circle cx="432" cy="345" r="1.8"/><circle cx="196" cy="446" r="0.6"/><circle cx="71" cy="544" r="0.8"/><circle cx="117" cy="617" r="0.7"/><circle cx="663" cy="127" r="1.1"/><circle cx="560" cy="710" r="1.1"/><circle cx="347" cy="873" r="1.1"/><circle cx="546" cy="974" r="0.8"/><circle cx="762" cy="823" r="1.5"/><circle cx="472" cy="222" r="1.0"/><circle cx="314" cy="405" r="0.6"/><circle cx="498" cy="155" r="0.9"/><circle cx="924" cy="71" r="1.4"/><circle cx="523" cy="929" r="1.1"/><circle cx="421" cy="603" r="1.7"/><circle cx="772" cy="765" r="0.6"/><circle cx="51" cy="959" r="0.9"/><circle cx="432" cy="12" r="1.1"/><circle cx="77" cy="282" r="0.5"/><circle cx="824" cy="129" r="0.8"/><circle cx="499" cy="719" r="1.2"/><circle cx="960" cy="773" r="0.8"/><circle cx="80" cy="38" r="1.6"/><circle cx="250" cy="281" r="1.8"/><circle cx="996" cy="489" r="0.7"/><circle cx="565" cy="704" r="1.5"/><circle cx="384" cy="435" r="1.4"/><circle cx="413" cy="934" r="1.6"/><circle cx="307" cy="684" r="1.0"/><circle cx="836" cy="73" r="0.9"/><circle cx="830" cy="518" r="1.0"/><circle cx="764" cy="250" r="1.5"/><circle cx="627" cy="632" r="1.7"/><circle cx="950" cy="384" r="0.9"/><circle cx="538" cy="34" r="0.4"/><circle cx="537" cy="403" r="0.9"/><circle cx="983" cy="332" r="1.1"/><circle cx="931" cy="569" r="1.3"/><circle cx="748" cy="100" r="0.6"/><circle cx="477" cy="571" r="1.0"/><circle cx="556" cy="189" r="1.3"/><circle cx="918" cy="315" r="1.8"/><circle cx="640" cy="988" r="0.7"/><circle cx="19" cy="192" r="0.5"/><circle cx="718" cy="51" r="1.6"/><circle cx="406" cy="196" r="1.5"/><circle cx="57" cy="152" r="1.1"/><circle cx="654" cy="828" r="1.8"/><circle cx="201" cy="518" r="1.2"/><circle cx="826" cy="889" r="0.7"/><circle cx="506" cy="461" r="0.5"/><circle cx="742" cy="54" r="0.8"/><circle cx="106" cy="531" r="1.6"/><circle cx="345" cy="809" r="0.7"/><circle cx="393" cy="98" r="1.6"/><circle cx="257" cy="181" r="0.7"/><circle cx="351" cy="500" r="1.4"/><circle cx="389" cy="689" r="1.0"/><circle cx="306" cy="978" r="0.9"/><circle cx="625" cy="429" r="0.7"/><circle cx="943" cy="516" r="1.4"/><circle cx="528" cy="470" r="1.6"/><circle cx="593" cy="172" r="0.4"/><circle cx="766" cy="885" r="1.6"/><circle cx="410" cy="114" r="1.6"/><circle cx="344" cy="231" r="0.8"/><circle cx="293" cy="127" r="1.1"/><circle cx="324" cy="901" r="0.7"/><circle cx="390" cy="759" r="1.6"/><circle cx="450" cy="756" r="1.3"/><circle cx="652" cy="855" r="0.8"/><circle cx="457" cy="477" r="1.1"/><circle cx="797" cy="342" r="1.0"/><circle cx="540" cy="223" r="0.5"/><circle cx="715" cy="467" r="0.5"/><circle cx="913" cy="92" r="1.2"/><circle cx="764" cy="322" r="1.1"/><circle cx="839" cy="499" r="0.7"/><circle cx="214" cy="301" r="1.8"/><circle cx="158" cy="450" r="1.7"/><circle cx="299" cy="496" r="1.5"/><circle cx="814" cy="509" r="0.9"/><circle cx="608" cy="708" r="0.9"/><circle cx="687" cy="360" r="1.1"/><circle cx="814" cy="229" r="0.6"/><circle cx="885" cy="819" r="1.7"/><circle cx="549" cy="970" r="1.4"/><circle cx="220" cy="760" r="0.6"/></svg><svg class="powder near" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><circle cx="14" cy="429" r="2.8"/><circle cx="6" cy="155" r="3.1"/><circle cx="340" cy="757" r="2.9"/><circle cx="84" cy="75" r="2.0"/><circle cx="739" cy="775" r="2.8"/><circle cx="852" cy="417" r="2.5"/><circle cx="926" cy="570" r="3.6"/><circle cx="430" cy="341" r="3.4"/><circle cx="23" cy="60" r="1.8"/><circle cx="626" cy="263" r="2.6"/><circle cx="945" cy="840" r="3.5"/><circle cx="66" cy="686" r="2.9"/><circle cx="832" cy="834" r="2.9"/><circle cx="671" cy="130" r="3.6"/><circle cx="480" cy="552" r="2.8"/><circle cx="674" cy="96" r="3.2"/><circle cx="516" cy="555" r="2.4"/><circle cx="998" cy="112" r="2.5"/><circle cx="169" cy="891" r="2.2"/><circle cx="48" cy="21" r="3.4"/><circle cx="145" cy="320" r="3.3"/><circle cx="608" cy="904" r="2.0"/><circle cx="164" cy="877" r="3.3"/><circle cx="512" cy="723" r="2.2"/></svg>
+  <div class="cw-stage">
+    <div class="line-box">
+      <svg viewBox="0 0 206 130" preserveAspectRatio="none">
+        <path class="track" pathLength="1" d="M92 0C55 37 181 34 118 72S-24 96 37 130" />
+        <path class="track echo" pathLength="1" d="M92 0C46 39 188 31 119 75S-12 96 37 130" />
+      </svg>
+    </div>
+    <svg class="insignia" viewBox="0 0 206 88" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <mask id="cw-blades" maskUnits="userSpaceOnUse" x="-10" y="-10" width="84" height="80">
+          <g fill="none" stroke="white" stroke-width="22">
+            <path class="cut" pathLength="1" d="M39 0L5 44Q42 34 65 6" />
+            <path class="cut under" pathLength="1" d="M-4 53Q30 53 65 31" />
+          </g>
+        </mask>
+      </defs>
+      <g mask="url(#cw-blades)" fill="currentColor"><path d="M1 46 37 5l-1 15L16 40C34 31 48 24 63 7L49 31C38 39 18 44 1 46Z"/><path d="M0 53C25 50 43 44 61 32L46 49C28 54 13 54 0 53Z"/></g>
+      <g class="han" fill="white">
+        <g transform="translate(82 2) skewX(-10)">
+          <path
+            d="M12 0H24L26 5H37V13H0V5H14ZM10 14H21L13 23H19L25 15H36C26 30 14 39 0 44V35L11 29H1V23ZM25 30H36L28 40L37 47L31 55L21 46Q13 53 0 57V48Q16 42 25 30ZM38 7H46V42H38ZM48 0H58V49Q58 56 51 56H39L37 47H48Z"
+          />
+          <path
+            transform="translate(65)"
+            d="M3 1H54V40L60 36V54Q46 60 44 48V10H13V25Q13 48 -2 57V42Q3 34 3 22ZM15 14H26L30 21L33 13H43Q41 22 36 30L44 45H33L29 38Q23 46 11 53V42Q19 36 24 29Z"
+          />
+        </g>
+      </g>
+      <g class="latin" fill="white">
+        <g transform="translate(3 72) skewX(-10)" fill-rule="evenodd">
+          <path d="M19 0H4L0 4V11L4 15H19V11H6L5 10V5L6 4H19Z" />
+          <path transform="translate(23)" d="M0 15L8 0H15L23 15H17L16 12H7L5 15ZM9 9H14L11.5 4Z" />
+          <path transform="translate(50)" d="M0 0H17L20 3V8L16 10L21 15H14L10 10H5V15H0ZM5 4V7H15V4Z" />
+          <path transform="translate(74)" d="M0 0H6L11 10L16 0H22L14 15H8Z" />
+          <path transform="translate(100)" d="M0 0H18V4H5V6H17V9H5V11H18V15H0Z" />
+          <path
+            transform="translate(122)"
+            d="M0 0H5L8 10L12 0H17L21 10L24 0H29L24 15H18L14.5 6L11 15H5Z"
+          />
+          <path transform="translate(155)" d="M0 0H5V15H0Z" />
+          <path transform="translate(165)" d="M0 15V0H5L14 9V0H19V15H14L5 6V15Z" />
+          <path transform="translate(189)" d="M0 0H13L17 4V11L13 15H0ZM5 4V11H11L12 10V5L11 4Z" />
+        </g>
+      </g>
+    </svg>
+  </div>
+  <div class="exposure"></div>
+</div>
+
+
+<main class="cw-recovery" style="background:linear-gradient(#06162a88,#06162aee),url('../../ridge-8.webp') 45% 40%/cover #06162a">
+  <svg role="img" aria-label="刻风 CARVEWIND" style="width:min(56vw,34vh,240px);color:#b5ff40;margin:0 auto 16px" viewBox="0 0 206 88" xmlns="http://www.w3.org/2000/svg">
+      <g fill="currentColor"><path d="M1 46 37 5l-1 15L16 40C34 31 48 24 63 7L49 31C38 39 18 44 1 46Z"/><path d="M0 53C25 50 43 44 61 32L46 49C28 54 13 54 0 53Z"/></g>
+      <g class="han" fill="white">
+        <g transform="translate(82 2) skewX(-10)">
+          <path
+            d="M12 0H24L26 5H37V13H0V5H14ZM10 14H21L13 23H19L25 15H36C26 30 14 39 0 44V35L11 29H1V23ZM25 30H36L28 40L37 47L31 55L21 46Q13 53 0 57V48Q16 42 25 30ZM38 7H46V42H38ZM48 0H58V49Q58 56 51 56H39L37 47H48Z"
+          />
+          <path
+            transform="translate(65)"
+            d="M3 1H54V40L60 36V54Q46 60 44 48V10H13V25Q13 48 -2 57V42Q3 34 3 22ZM15 14H26L30 21L33 13H43Q41 22 36 30L44 45H33L29 38Q23 46 11 53V42Q19 36 24 29Z"
+          />
+        </g>
+      </g>
+      <g class="latin" fill="white">
+        <g transform="translate(3 72) skewX(-10)" fill-rule="evenodd">
+          <path d="M19 0H4L0 4V11L4 15H19V11H6L5 10V5L6 4H19Z" />
+          <path transform="translate(23)" d="M0 15L8 0H15L23 15H17L16 12H7L5 15ZM9 9H14L11.5 4Z" />
+          <path transform="translate(50)" d="M0 0H17L20 3V8L16 10L21 15H14L10 10H5V15H0ZM5 4V7H15V4Z" />
+          <path transform="translate(74)" d="M0 0H6L11 10L16 0H22L14 15H8Z" />
+          <path transform="translate(100)" d="M0 0H18V4H5V6H17V9H5V11H18V15H0Z" />
+          <path
+            transform="translate(122)"
+            d="M0 0H5L8 10L12 0H17L21 10L24 0H29L24 15H18L14.5 6L11 15H5Z"
+          />
+          <path transform="translate(155)" d="M0 0H5V15H0Z" />
+          <path transform="translate(165)" d="M0 15V0H5L14 9V0H19V15H14L5 6V15Z" />
+          <path transform="translate(189)" d="M0 0H13L17 4V11L13 15H0ZM5 4V11H11L12 10V5L11 4Z" />
+        </g>
+      </g>
+    </svg>
+  <button onclick="location.reload()">重播片头</button>
+  <a class="secondary" href="../../">进入刻风</a>
+</main>
+<script>
+  ;(() => {
+    // One document, one clock. Do not depend on app startup, image requests or routing.
+    const intro = document.getElementById('cw-intro')
+    const below = document.querySelectorAll('#root, .cw-recovery')
+    const limit = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 650 : 2500
+    const started = performance.now()
+    below.forEach((el) => (el.inert = true))
+    // Shortcuts are registered on window, outside the inert tree.
+    const block = (e) => {
+      if (
+        ['Tab', ' ', 'PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key) ||
+        ((e.ctrlKey || e.metaKey) && e.key?.toLowerCase() === 'k')
+      ) {
+        e.preventDefault()
+        e.stopImmediatePropagation()
+      }
+    }
+    intro.addEventListener('wheel', (e) => e.preventDefault(), { passive: false })
+    const clock = setTimeout(finish, limit)
+    function finish() {
+      clearTimeout(clock)
+      window.removeEventListener('keydown', block, true)
+      window.removeEventListener('pagehide', finish)
+      document.removeEventListener('visibilitychange', check)
+      intro.remove()
+      below.forEach((el) => (el.inert = false))
+    }
+    function check() {
+      if (performance.now() - started >= limit) finish()
+    }
+    intro.addEventListener('animationend', (e) => {
+      if (e.target === intro) finish()
+    })
+    window.addEventListener('keydown', block, true)
+    window.addEventListener('pagehide', finish)
+    document.addEventListener('visibilitychange', check)
+  })()
+</script>
+</body></html>

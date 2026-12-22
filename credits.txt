@@ -1,5 +1,6 @@
-刻风 CARVEWIND · 素材与许可
+滑雪派 SkiPi · 素材与许可
 
+品牌与插画采用项目授权的 SkiPi 设计资产。地球基于 Natural Earth 1:10m Shaded Relief 与 1:50m Gray Earth 地形及水域（公共领域，重采样着色） https://www.naturalearthdata.com/about/terms-of-use/
 部分演示配图为生成场景及 Unsplash，人物与内置轨迹用于示例。
 天气与降雪估算 https://open-meteo.com/ · CC BY 4.0 · 按时段汇总并换算单位。测站 USDA NRCS SNOTEL。坐标与许可见 resorts/sites.json 。
 卫星底图为 EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH https://eox.at (Contains modified Copernicus Sentinel data 2024) · 拼接裁切 · https://creativecommons.org/licenses/by-nc-sa/4.0/

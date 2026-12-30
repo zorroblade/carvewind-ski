@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#092234" />
+    <title>全国雪场资料 · 滑雪派</title>
+    <script type="module" crossorigin src="./assets/index-B7mmpBwP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-qkzVbMPl.css">
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M0 24 12 5l4 6-4 6-1-2-5 9ZM9 24 22 3l12 21H18l3-5h4l-3-5-7 10Z"
+          />
+        </svg>
+        滑雪派 <span>雪场图册</span>
+      </div>
+      <a href="#download">下载资料 ↓</a>
+    </header>
+    <main>
+      <div class="heading">
+        <h1>全国雪场资料</h1>
+        <time id="date"></time>
+      </div>
+      <section id="totals" aria-label="数据概览"></section>
+      <div class="filter">
+        <div class="search">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            stroke="currentColor"
+            stroke-width="2"
+            fill="none"
+          >
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" />
+          </svg>
+          <input
+            id="query"
+            type="search"
+            aria-label="搜索雪场"
+            placeholder="搜索雪场名称或地区"
+            autocomplete="off"
+          />
+        </div>
+        <select id="region" aria-label="按地区筛选">
+          <option value="">全部地区</option>
+        </select>
+        <div id="status" role="group" aria-label="按核对状态筛选">
+          <button data-filter="all" aria-pressed="true">全部</button>
+          <button data-filter="main" aria-pressed="false">主表</button>
+          <button data-filter="check" aria-pressed="false">待核</button>
+        </div>
+        <span id="amount" aria-live="polite"></span>
+      </div>
+      <div class="work">
+        <aside id="list" aria-label="雪场列表"></aside>
+        <div class="switch">
+          <button id="prev" aria-label="上一条">‹</button>
+          <select id="pick" aria-label="切换雪场"></select>
+          <button id="next" aria-label="下一条">›</button>
+        </div>
+        <article>
+          <div class="title">
+            <span id="tag"></span>
+            <h2 id="name" aria-live="polite">正在读取雪场资料…</h2>
+          </div>
+          <p id="where"></p>
+          <p id="review"></p>
+          <div id="map">
+            <svg
+              id="plot"
+              role="img"
+              aria-label="雪场线位示意图"
+              preserveAspectRatio="xMidYMid meet"
+            ></svg>
+            <span id="north" aria-hidden="true">N</span>
+            <span id="hint" role="status"></span>
+          </div>
+          <div id="legend"></div>
+          <section id="metrics" aria-label="雪场统计"></section>
+        </article>
+      </div>
+      <p class="fine">
+        <span id="scope"></span>雪道按地图线段统计，一条命名雪道可能分为多段。待核记录不计入主表。0
+        表示未收录，—
+        表示数据缺失。含废弃、野雪和风险标注线路，图示仅供资料查阅，不能用于导航或判断实时营业状态。
+      </p>
+      <section id="download">
+        <div>
+          <h2>下载全国资料</h2>
+          <p>SHP、CSV 与 GeoJSON · WGS 84 · 经度在前，纬度在后</p>
+        </div>
+        <button id="pack">下载 GIS 资料包 ↓</button>
+        <nav aria-label="单项下载">
+          <a href="./data/ski.csv" download>雪场索引 CSV</a>
+          <a href="./data/points.geojson" download>雪场点位 GeoJSON</a>
+          <a href="./data/areas.geojson" download>参考范围 GeoJSON</a>
+          <a href="./data/pistes.geojson" download>雪道 GeoJSON</a>
+          <a href="./data/lifts.geojson" download>索道与输送设施 GeoJSON</a>
+          <a href="./data/readme.txt">数据说明 ↗</a>
+        </nav>
+      </section>
+    </main>
+    <footer>
+      Data from <a href="https://openskistats.org/">OpenSkiStats</a> /
+      <a href="https://openskidata.org/">OpenSkiData</a> / OpenSkiMap.org,
+      <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors (ODbL)</a>,
+      Skimap.org, Who’s On First, © Mapterhorn ·
+      <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> ·
+      <a href="./fflate-license.txt">fflate 许可</a>
+    </footer>
+  </body>
+</html>

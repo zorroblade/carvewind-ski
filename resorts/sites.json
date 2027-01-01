@@ -1,5 +1,5 @@
 {
-  "attribution": "Adapted from SnowGuide via OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who’s On First, © Mapterhorn. Stations from USDA NRCS SNOTEL.",
+  "attribution": "Adapted from SnowGuide via OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who’s On First, © Mapterhorn. Stations from USDA NRCS SNOTEL. Yaoxue reference point © OpenStreetMap contributors via Mapcarta https://mapcarta.com/W1316726163 (2027-01-01).",
   "license": "https://opendatacommons.org/licenses/odbl/1-0/",
   "source": "https://snowguide.com/data/resorts.csv",
   "date": "2026-11-02",
@@ -88,6 +88,11 @@
       "lat": 46.5327,
       "lon": 90.35261,
       "slug": "ski-area-way-1101207107"
+    },
+    "yaoxue": {
+      "lat": 30.9215,
+      "lon": 121.90217,
+      "slug": "osm-way-1316726163"
     },
     "whistler": {
       "lat": 50.08479,
